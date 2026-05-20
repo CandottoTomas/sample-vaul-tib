@@ -40,3 +40,16 @@
         btn.className = "w3-button w3-block w3-section w3-round w3-green";
     }
 };
+
+async function okLogin(usern,passw)
+{
+   // 1. Login como productor (pepe) para obtener un token válido
+    const response = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: usern, password: passw }) // Usamos los valores que vienen
+    });
+    const data = await response.json();
+    // Guardamos el token para tests de samples
+    localStorage.setItem('test_token', data.token);
+}
