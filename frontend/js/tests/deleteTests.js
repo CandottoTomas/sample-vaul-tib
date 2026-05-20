@@ -18,7 +18,7 @@
 /**
  * Test: GET /api/samples/my-samples
  */
- testUtils.createTestButton("Test eliminar sambples Dinamico", async (btn) => {
+ testUtils.createTestButton("Test eliminar Sample Dinamico", async (btn) => {
     // 1. Asegurar y guardar una sesión válida
     await okLogin();
     const token = localStorage.getItem('test_token');
